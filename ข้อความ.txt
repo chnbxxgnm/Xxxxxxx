@@ -1,0 +1,70 @@
+{variant="standard" id="48321"}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ร้านยายแมว - อาหารตามสั่ง</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+}
+header {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+}
+h1 {
+  color: #FFD700;
+}
+.container {
+  padding: 15px;
+}
+.menu-item {
+  background: #111;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.call { background: #28a745; color: #fff; }
+.line { background: #00c300; color: #fff; }
+.order { background: #ff5722; color: #fff; }
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>ร้านยายแมว 🐱</h1>
+  <p>อาหารตามสั่ง อร่อย สะอาด ราคาประหยัด</p>
+  <p>เปิดทุกวัน 08:00 - 20:00</p>
+</header>
+
+<div class="container">
+
+<h2>🍳 เมนูแนะนำ</h2>
+
+<div class="menu-item">ข้าวกะเพราหมูสับไข่ดาว - 50 บาท</div>
+<div class="menu-item">ข้าวผัดหมู - 45 บาท</div>
+<div class="menu-item">ผัดซีอิ๊วหมู - 50 บาท</div>
+<div class="menu-item">ราดหน้า - 55 บาท</div>
+
+<h2>📍 ติดต่อร้าน</h2>
+<p>โทร: 08X-XXX-XXXX</p>
+<p>LINE: @yaimaew</p>
+
+<button class="call">📞 โทรสั่งอาหาร</button>
+<button class="line">💬 แชท LINE</button>
+<but
